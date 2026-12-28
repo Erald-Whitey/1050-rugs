@@ -9,7 +9,7 @@ striped placeholder that names the file it expects. Drop a `.jpg` at the path an
 
 ```
 images/
-├── site/                 hero.jpg, origin-sheep.jpg, origin-town.jpg, origin-wool.jpg,
+├── site/                 hero.jpg, origin-vodice-church.jpg, origin-vodice.jpg, origin-wool.jpg,
 │                         custom-loom.jpg, weaver-portrait.jpg
 ├── craft/                shearing.jpg, washing.jpg, spinning.jpg, dyeing.jpg, weaving.jpg
 └── collection/           one folder per rug category
