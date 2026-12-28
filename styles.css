@@ -1,0 +1,18 @@
+html{scroll-behavior:smooth}
+body{margin:0;background:#f3ede3;color:#231b16;font-family:Karla,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8a2f22;text-decoration:none}a:hover{color:#231b16}
+*{box-sizing:border-box}
+input,select,textarea,button{font-family:Karla,sans-serif}
+button[type=submit]:hover{background:#8a2f22!important}
+
+/* Image slot: shows the photo at its path, or a labelled placeholder until it is added */
+.slot{position:absolute;inset:0;margin:0;background:#e9e0d2;overflow:hidden}
+.slot img{width:100%;height:100%;object-fit:cover;display:block}
+.slot .ph{display:none}
+.slot.empty img{display:none}
+.slot.empty .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:100%;padding:20px;text-align:center;color:#6b5d50;font-size:14px;line-height:1.4;
+  background:repeating-linear-gradient(45deg,#e9e0d2 0 14px,#e3d8c8 14px 28px);border:1px dashed #c9bba6}
+.slot.empty .ph code{font-size:11px;color:#8a2f22;background:rgba(243,237,227,.85);padding:3px 6px;word-break:break-all}
+.slot.round{border-radius:50%}
+.slot.round.empty .ph{padding:0;border-radius:50%}
+.slot.round.empty .ph span,.slot.round.empty .ph code{display:none}
